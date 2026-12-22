@@ -1,5 +1,5 @@
-kafka-python==2.0.2
+kafka-python==2.3.2
 loguru==0.6.0
-pydantic==1.10.2
-python-dotenv==0.21.0
+pydantic==1.10.13
+python-dotenv==1.2.2
 tgtg==0.13.1
